@@ -9,4 +9,6 @@ A personal reference covering high-level design (HLD) and low-level design (LLD)
 | Track | Content | What is covered | Links |
 |:--|:--|:--|:--|
 | HLD | 01. Foundations | Systems and core components, scaling, data-intensive vs compute-intensive problems, requirements, DNS and API styles | [PDF](HLD/01-Foundations/HLD-01-Foundations.pdf) · [PPTX](HLD/01-Foundations/HLD-01-Foundations.pptx) |
+| HLD | 02. REST APIs | JSON, endpoints and methods, nested resources, path, query and body parameters, status codes and response design | [PDF](HLD/02-REST-APIs/HLD-02-REST-APIs.pdf) · [PPTX](HLD/02-REST-APIs/HLD-02-REST-APIs.pptx) |
+| HLD | 03. Databases | SQL tables, constraints and relationships, database scaling, NoSQL families and choosing between SQL and NoSQL | [PDF](HLD/03-Databases/HLD-03-Databases.pdf) · [PPTX](HLD/03-Databases/HLD-03-Databases.pptx) |
 | LLD | No content yet | | |
