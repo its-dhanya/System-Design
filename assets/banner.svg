@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 320" width="1200" height="320" role="img" aria-label="System Design study notes">
+<rect width="1200" height="320" rx="18" fill="#070B14"/>
+<line x1="40" y1="0" x2="40" y2="320" stroke="#13203A"/>
+<line x1="80" y1="0" x2="80" y2="320" stroke="#13203A"/>
+<line x1="120" y1="0" x2="120" y2="320" stroke="#13203A"/>
+<line x1="160" y1="0" x2="160" y2="320" stroke="#13203A"/>
+<line x1="200" y1="0" x2="200" y2="320" stroke="#13203A"/>
+<line x1="240" y1="0" x2="240" y2="320" stroke="#13203A"/>
+<line x1="280" y1="0" x2="280" y2="320" stroke="#13203A"/>
+<line x1="320" y1="0" x2="320" y2="320" stroke="#13203A"/>
+<line x1="360" y1="0" x2="360" y2="320" stroke="#13203A"/>
+<line x1="400" y1="0" x2="400" y2="320" stroke="#13203A"/>
+<line x1="440" y1="0" x2="440" y2="320" stroke="#13203A"/>
+<line x1="480" y1="0" x2="480" y2="320" stroke="#13203A"/>
+<line x1="520" y1="0" x2="520" y2="320" stroke="#13203A"/>
+<line x1="560" y1="0" x2="560" y2="320" stroke="#13203A"/>
+<line x1="600" y1="0" x2="600" y2="320" stroke="#13203A"/>
+<line x1="640" y1="0" x2="640" y2="320" stroke="#13203A"/>
+<line x1="680" y1="0" x2="680" y2="320" stroke="#13203A"/>
+<line x1="720" y1="0" x2="720" y2="320" stroke="#13203A"/>
+<line x1="760" y1="0" x2="760" y2="320" stroke="#13203A"/>
+<line x1="800" y1="0" x2="800" y2="320" stroke="#13203A"/>
+<line x1="840" y1="0" x2="840" y2="320" stroke="#13203A"/>
+<line x1="880" y1="0" x2="880" y2="320" stroke="#13203A"/>
+<line x1="920" y1="0" x2="920" y2="320" stroke="#13203A"/>
+<line x1="960" y1="0" x2="960" y2="320" stroke="#13203A"/>
+<line x1="1000" y1="0" x2="1000" y2="320" stroke="#13203A"/>
+<line x1="1040" y1="0" x2="1040" y2="320" stroke="#13203A"/>
+<line x1="1080" y1="0" x2="1080" y2="320" stroke="#13203A"/>
+<line x1="1120" y1="0" x2="1120" y2="320" stroke="#13203A"/>
+<line x1="1160" y1="0" x2="1160" y2="320" stroke="#13203A"/>
+<line x1="0" y1="40" x2="1200" y2="40" stroke="#13203A"/>
+<line x1="0" y1="80" x2="1200" y2="80" stroke="#13203A"/>
+<line x1="0" y1="120" x2="1200" y2="120" stroke="#13203A"/>
+<line x1="0" y1="160" x2="1200" y2="160" stroke="#13203A"/>
+<line x1="0" y1="200" x2="1200" y2="200" stroke="#13203A"/>
+<line x1="0" y1="240" x2="1200" y2="240" stroke="#13203A"/>
+<line x1="0" y1="280" x2="1200" y2="280" stroke="#13203A"/>
+<text x="64" y="150" font-family="Menlo,Consolas,monospace" font-size="54" font-weight="700" fill="#EAF6FF" letter-spacing="3">SYSTEM DESIGN</text>
+<text x="66" y="194" font-family="Menlo,Consolas,monospace" font-size="20" fill="#38E8FF" letter-spacing="6">HLD // STUDY NOTES</text>
+<line x1="800" y1="160" x2="900" y2="160" stroke="#38E8FF" stroke-width="2" stroke-dasharray="6 6" opacity="0.8"><animate attributeName="stroke-dashoffset" from="24" to="0" dur="1.2s" repeatCount="indefinite"/></line>
+<line x1="900" y1="160" x2="1010" y2="95" stroke="#38E8FF" stroke-width="2" stroke-dasharray="6 6" opacity="0.8"><animate attributeName="stroke-dashoffset" from="24" to="0" dur="1.2s" repeatCount="indefinite"/></line>
+<line x1="900" y1="160" x2="1010" y2="225" stroke="#38E8FF" stroke-width="2" stroke-dasharray="6 6" opacity="0.8"><animate attributeName="stroke-dashoffset" from="24" to="0" dur="1.2s" repeatCount="indefinite"/></line>
+<line x1="1010" y1="95" x2="1120" y2="160" stroke="#38E8FF" stroke-width="2" stroke-dasharray="6 6" opacity="0.8"><animate attributeName="stroke-dashoffset" from="24" to="0" dur="1.2s" repeatCount="indefinite"/></line>
+<line x1="1010" y1="225" x2="1120" y2="160" stroke="#38E8FF" stroke-width="2" stroke-dasharray="6 6" opacity="0.8"><animate attributeName="stroke-dashoffset" from="24" to="0" dur="1.2s" repeatCount="indefinite"/></line>
+<circle cx="800" cy="160" r="30" fill="#070B14" stroke="#38E8FF" stroke-width="2.5"/><text x="800" y="165" text-anchor="middle" font-family="Menlo,Consolas,monospace" font-size="14" fill="#38E8FF">client</text>
+<circle cx="900" cy="160" r="30" fill="#070B14" stroke="#B58CFF" stroke-width="2.5"/><text x="900" y="165" text-anchor="middle" font-family="Menlo,Consolas,monospace" font-size="14" fill="#B58CFF">lb</text>
+<circle cx="1010" cy="95" r="30" fill="#070B14" stroke="#38E8FF" stroke-width="2.5"/><text x="1010" y="100" text-anchor="middle" font-family="Menlo,Consolas,monospace" font-size="14" fill="#38E8FF">app</text>
+<circle cx="1010" cy="225" r="30" fill="#070B14" stroke="#38E8FF" stroke-width="2.5"/><text x="1010" y="230" text-anchor="middle" font-family="Menlo,Consolas,monospace" font-size="14" fill="#38E8FF">app</text>
+<circle cx="1120" cy="160" r="30" fill="#070B14" stroke="#5CFFB0" stroke-width="2.5"/><text x="1120" y="165" text-anchor="middle" font-family="Menlo,Consolas,monospace" font-size="14" fill="#5CFFB0">db</text>
+</svg>
