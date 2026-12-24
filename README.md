@@ -13,4 +13,5 @@ A personal reference covering high-level design (HLD) and low-level design (LLD)
 | HLD | 03. Databases | SQL tables, constraints and relationships, database scaling, NoSQL families and choosing between SQL and NoSQL | [PDF](HLD/03-Databases/HLD-03-Databases.pdf) · [PPTX](HLD/03-Databases/HLD-03-Databases.pptx) |
 | HLD | 04. Caching | Cache hits and misses, TTL, read and write strategies and eviction policies | [PDF](HLD/04-Caching/HLD-04-Caching.pdf) · [PPTX](HLD/04-Caching/HLD-04-Caching.pptx) |
 | HLD | 05. Load Balancing | Load balancing algorithms, sticky and stateless sessions and server health checks | [PDF](HLD/05-Load-Balancing/HLD-05-Load-Balancing.pdf) · [PPTX](HLD/05-Load-Balancing/HLD-05-Load-Balancing.pptx) |
+| HLD | 06. Distributed Databases | Distributed databases, single-leader, multi-leader and leaderless replication, conflicts and quorum | [PDF](HLD/06-Distributed-Databases/HLD-06-Distributed-Databases.pdf) · [PPTX](HLD/06-Distributed-Databases/HLD-06-Distributed-Databases.pptx) |
 | LLD | No content yet | | |
