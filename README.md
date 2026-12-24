@@ -14,4 +14,5 @@ A personal reference covering high-level design (HLD) and low-level design (LLD)
 | HLD | 04. Caching | Cache hits and misses, TTL, read and write strategies and eviction policies | [PDF](HLD/04-Caching/HLD-04-Caching.pdf) · [PPTX](HLD/04-Caching/HLD-04-Caching.pptx) |
 | HLD | 05. Load Balancing | Load balancing algorithms, sticky and stateless sessions and server health checks | [PDF](HLD/05-Load-Balancing/HLD-05-Load-Balancing.pdf) · [PPTX](HLD/05-Load-Balancing/HLD-05-Load-Balancing.pptx) |
 | HLD | 06. Distributed Databases | Distributed databases, single-leader, multi-leader and leaderless replication, conflicts and quorum | [PDF](HLD/06-Distributed-Databases/HLD-06-Distributed-Databases.pdf) · [PPTX](HLD/06-Distributed-Databases/HLD-06-Distributed-Databases.pptx) |
+| HLD | 07. Partitioning and CAP | Range and hash partitioning, hotspots, secondary indexes and the CAP theorem | [PDF](HLD/07-Partitioning-CAP/HLD-07-Partitioning-CAP.pdf) · [PPTX](HLD/07-Partitioning-CAP/HLD-07-Partitioning-CAP.pptx) |
 | LLD | No content yet | | |
