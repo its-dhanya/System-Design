@@ -16,4 +16,6 @@ A personal reference covering high-level design (HLD) and low-level design (LLD)
 | HLD | 06. Distributed Databases | Distributed databases, single-leader, multi-leader and leaderless replication, conflicts and quorum | [PDF](HLD/06-Distributed-Databases/HLD-06-Distributed-Databases.pdf) · [PPTX](HLD/06-Distributed-Databases/HLD-06-Distributed-Databases.pptx) |
 | HLD | 07. Partitioning and CAP | Range and hash partitioning, hotspots, secondary indexes and the CAP theorem | [PDF](HLD/07-Partitioning-CAP/HLD-07-Partitioning-CAP.pdf) · [PPTX](HLD/07-Partitioning-CAP/HLD-07-Partitioning-CAP.pptx) |
 | HLD | 08. Message Queues | Synchronous and asynchronous work, queues, publish and subscribe, dead letter queues and duplicates | [PDF](HLD/08-Message-Queues/HLD-08-Message-Queues.pdf) · [PPTX](HLD/08-Message-Queues/HLD-08-Message-Queues.pptx) |
+| HLD | 09. Faults and Monitoring | Hardware, software and human faults, API and machine monitoring, latency percentiles | [PDF](HLD/09-Faults-Monitoring/HLD-09-Faults-Monitoring.pdf) · [PPTX](HLD/09-Faults-Monitoring/HLD-09-Faults-Monitoring.pptx) |
+| HLD | 10. Video Streaming Design | Requirements, segments, adaptive bitrate, architecture, storage and bandwidth estimates | [PDF](HLD/10-Video-Streaming/HLD-10-Video-Streaming.pdf) · [PPTX](HLD/10-Video-Streaming/HLD-10-Video-Streaming.pptx) |
 | LLD | No content yet | | |
